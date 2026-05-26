@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Master",
+  "description": "A fully functional offline multiplayer Ludo game equipped with a complete rule engine and mock admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
